@@ -1,12 +1,12 @@
-# Dogstarter: MyDoge Wallet listing assets
+# DogStarter: MyDoge Wallet listing assets
 
-Official listing assets for **Dogstarter** (PNG, exact sizes).
+Official listing assets for **DogStarter** (PNG, exact sizes).
 
 **Download all at once:** [Dogstarter-MyDoge-listing-assets.zip](https://github.com/dogstarter/dogstarter/raw/main/mydoge-listing/Dogstarter-MyDoge-listing-assets.zip) (8 PNG files, no other file types)
 
 ## Listing info
 
-- **Project title:** Dogstarter
+- **Project title:** DogStarter
 - **Short description:** Meme coin launchpad
 - **Longer description:** Launch and trade meme coins on DogeOS: fair bonding curves, automatic DEX listing, locked liquidity, and fees shared with creators.
 - **Dapp link:** https://dogstarter.dog
