@@ -20,10 +20,10 @@ DogStarter is a meme coin launchpad on **DogeOS**, the EVM app layer for Dogecoi
 
 <table>
 <tr>
-<td width="25%" valign="top"><b>01 Launch</b><br>Pick a name, picture and ticker. A fair launch costs 1 DOGE. No code and no presale.</td>
-<td width="25%" valign="top"><b>02 Trade</b><br>Everyone buys and sells on the same bonding curve from the first block, with anti-snipe protection.</td>
-<td width="25%" valign="top"><b>03 Graduate</b><br>When the curve fills, the token and its liquidity move to DogSwap automatically.</td>
-<td width="25%" valign="top"><b>04 Keep trading</b><br>Locked liquidity, live charts, limit orders, take profit and stop loss on DogSwap.</td>
+<td valign="top"><img src="assets/spacer.svg" width="180" height="1" alt=""><br><b>01 Launch</b><br>Pick a name, picture and ticker. A fair launch costs 1 DOGE. No code and no presale.</td>
+<td valign="top"><img src="assets/spacer.svg" width="180" height="1" alt=""><br><b>02 Trade</b><br>Everyone buys and sells on the same bonding curve from the first block, with anti-snipe protection.</td>
+<td valign="top"><img src="assets/spacer.svg" width="180" height="1" alt=""><br><b>03 Graduate</b><br>When the curve fills, the token and its liquidity move to DogSwap automatically.</td>
+<td valign="top"><img src="assets/spacer.svg" width="180" height="1" alt=""><br><b>04 Keep trading</b><br>Locked liquidity, live charts, limit orders, take profit and stop loss on DogSwap.</td>
 </tr>
 </table>
 
@@ -45,6 +45,24 @@ DogStarter is a meme coin launchpad on **DogeOS**, the EVM app layer for Dogecoi
 - [ ] Professional manual audit
 - [ ] Safe multisig as contract owner on mainnet
 - [ ] Mainnet launch, following the DogeOS mainnet
+
+## Get started on testnet
+
+<table>
+<tr><td valign="top"><img src="assets/spacer.svg" width="390" height="1" alt=""><br><b>1. Add DogeOS testnet to your wallet</b><br>DogStarter adds and switches the network for you when you connect. To add it by hand, use the details on the right.</td>
+<td valign="top"><img src="assets/spacer.svg" width="390" height="1" alt=""><br><b>Network details</b><br>Name: <code>DogeOS Testnet</code><br>Chain ID: <code>6281971</code><br>RPC: <code>https://rpc.testnet.dogeos.com</code><br>Explorer: <a href="https://dogeos-testnet.l2scan.co">dogeos-testnet.l2scan.co</a><br>Currency: <code>DOGE</code></td></tr>
+<tr><td valign="top"><b>2. Get test DOGE</b><br>Claim free test DOGE from the DogeOS testnet faucet. Test DOGE has no real value.</td>
+<td valign="top"><b>3. Launch or trade</b><br>Open <a href="https://dogstarter.dog">dogstarter.dog</a>, connect, and launch a token or buy one from the board.</td></tr>
+</table>
+
+## FAQ
+
+<details><summary><b>Is DogStarter live on mainnet?</b></summary><br>Not yet. DogStarter runs on DogeOS testnet today. Mainnet follows the DogeOS mainnet launch.</details>
+<details><summary><b>How much does it cost to launch a token?</b></summary><br>A fair launch costs 1 DOGE, plus network gas. There is no presale and no code to write.</details>
+<details><summary><b>What happens when a token graduates?</b></summary><br>When the bonding curve fills, the token and its liquidity move to DogSwap automatically, and the liquidity is locked.</details>
+<details><summary><b>Are the contracts audited?</b></summary><br>Contracts v1.0 are checked with automated security scans, unit and fuzz tests, and static analysis. A professional manual audit is planned before mainnet. See the <a href="security/">security scan report</a>.</details>
+<details><summary><b>Which wallets can I use?</b></summary><br>MyDoge, MetaMask and WalletConnect wallets, or sign in with email, Google or X through the DogeOS SDK.</details>
+<details><summary><b>How do I report a bug?</b></summary><br>Email <a href="mailto:contact@dogstarter.dog">contact@dogstarter.dog</a>. Please report security issues privately first.</details>
 
 ## Security
 
@@ -78,9 +96,9 @@ DogeOS testnet, chain ID `6281971`. Click an address to open it in the explorer.
 ## Links
 
 <table>
-<tr><td width="33%"><b>App</b><br><a href="https://dogstarter.dog">dogstarter.dog</a><br><a href="https://swap.dogstarter.dog">swap.dogstarter.dog</a></td>
-<td width="33%"><b>Social</b><br><a href="https://x.com/dogstarterhq">X @dogstarterhq</a><br><a href="https://t.me/dogstarter">Telegram channel</a> · <a href="https://t.me/dogstarter_dog">Community chat</a></td>
-<td width="33%"><b>Contact and assets</b><br><a href="mailto:contact@dogstarter.dog">contact@dogstarter.dog</a><br><a href="mydoge-listing/">MyDoge listing assets</a></td></tr>
+<tr><td valign="top"><img src="assets/spacer.svg" width="250" height="1" alt=""><br><b>App</b><br><a href="https://dogstarter.dog">dogstarter.dog</a><br><a href="https://swap.dogstarter.dog">swap.dogstarter.dog</a></td>
+<td valign="top"><img src="assets/spacer.svg" width="250" height="1" alt=""><br><b>Social</b><br><a href="https://x.com/dogstarterhq">X @dogstarterhq</a><br><a href="https://t.me/dogstarter">Telegram channel</a> · <a href="https://t.me/dogstarter_dog">Community chat</a></td>
+<td valign="top"><img src="assets/spacer.svg" width="250" height="1" alt=""><br><b>Contact and assets</b><br><a href="mailto:contact@dogstarter.dog">contact@dogstarter.dog</a><br><a href="mydoge-listing/">MyDoge listing assets</a></td></tr>
 </table>
 
-<p align="center"><img src="logo.svg" alt="DogStarter" width="72"><br>Such launch. Very fair. Wow.</sub></p>
+<p align="center"><a href="https://dogstarter.dog"><img src="assets/footer.svg" width="100%" alt="DogStarter. Such launch. Very fair. Wow."></a></p>
