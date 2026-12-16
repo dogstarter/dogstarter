@@ -2,11 +2,11 @@
   <img src="banner.svg" alt="DogStarter: launch and trade meme coins on DogeOS" width="100%">
 </p>
 
+<p align="center"><img src="assets/status.svg" height="30" alt="DogeOS testnet, chain ID 6281971, verified on Sourcify, automated security scans"></p>
+
 <p align="center"><a href="https://dogstarter.dog"><img src="assets/cta-app.svg" height="48" alt="Launch app"></a><a href="https://swap.dogstarter.dog"><img src="assets/cta-dogswap.svg" height="48" alt="Open DogSwap"></a></p>
 
 <p align="center"><a href="https://x.com/dogstarterhq"><img src="assets/soc-x.svg" height="40" alt="X"></a><a href="https://t.me/dogstarter"><img src="assets/soc-telegram.svg" height="40" alt="Telegram channel"></a><a href="https://t.me/dogstarter_dog"><img src="assets/soc-chat.svg" height="40" alt="Community chat"></a><a href="mailto:contact@dogstarter.dog"><img src="assets/soc-mail.svg" height="40" alt="Email"></a></p>
-
-<p align="center"><img src="assets/status.svg" height="30" alt="DogeOS testnet, chain ID 6281971, verified on Sourcify, automated security scans"></p>
 
 ## About DogStarter
 
